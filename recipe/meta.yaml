@@ -1,5 +1,5 @@
 {% set name = "pyobistools" %}
-{% set version = "1.0.0" %}
+{% set version = "1.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pyobistools-{{ version }}.tar.gz
-  sha256: 874144adea8918e0c74a3f1cf62e0f8593ceba9b8aa747703575589061f07087
+  sha256: 04c51393376881678046f941c9b4975609b29b119b363ac912094194d8b61246
 
 build:
   noarch: python
